@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-accent: #C99A3B;
+  --color-showroom-mist: #8C9CB2;
+  --color-showroom-mist-deep: #6D7E96;
+  --color-light-primary: #1C1917;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #33302D;
+  --color-light-on-primary-container: #E9E1DD;
+  --color-light-secondary: #7C5800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDEA6;
+  --color-light-on-secondary-container: #412D00;
+  --color-light-tertiary: #3B4856;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #D6E4F6;
+  --color-light-on-tertiary-container: #101D2A;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-surface: #FFF8F3;
+  --color-light-surface-dim: #E0D9D3;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAF2EC;
+  --color-light-surface-container: #F4EDE6;
+  --color-light-surface-container-high: #EEE7E1;
+  --color-light-surface-container-highest: #E9E1DB;
+  --color-light-on-surface: #1E1B17;
+  --color-light-on-surface-variant: #4D4540;
+  --color-light-outline: #7E7570;
+  --color-light-outline-variant: #D0C4BE;
+  --color-light-inverse-surface: #33302C;
+  --color-light-inverse-on-surface: #F7EFE9;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: #8C9CB2;
+    color: #1E1B17;
+    font-family: "Poppins", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #8C9CB2;
+    color: #1E1B17;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #7C5800;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.showroom-grain {
+  background-image: radial-gradient(rgba(30, 27, 23, 0.055) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+.product-cutout {
+  mix-blend-mode: multiply;
+}
+
+@keyframes centerFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) scale(1.015);
+  }
+}
+
+.animate-center-float {
+  animation: centerFloat 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes panelFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-panel-enter {
+  animation: panelFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@media (max-width: 767px) {
+  html,
+  body,
+  html *,
+  body * {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  html *::-webkit-scrollbar,
+  body *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-center-float,
+  .animate-panel-enter {
+    animation: none;
+  }
+}

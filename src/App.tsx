@@ -12,6 +12,7 @@ import { SearchOverlay } from './components/SearchOverlay';
 import { WishlistDrawer } from './components/WishlistDrawer';
 import { AccountModal } from './components/AccountModal';
 import type { AppView, CartItem, CurrencyCode, OrderRecord, Product, ProductCategory } from './types/store';
+import { BuyTemplateButton } from './components/BuyTemplateButton';
 
 const STORAGE_KEYS = {
   bag: 'dolor_bag_v1',
@@ -351,6 +352,9 @@ export default function App() {
           })
         }
       />
+
+      {/* Fixed Right-Side Buy Template Button across all pages & viewports */}
+      <BuyTemplateButton />
 
       <AccountModal
         open={accountOpen}

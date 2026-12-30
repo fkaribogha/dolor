@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { MONOGRAM_LOGO_URL, PRODUCTS, formatPrice } from '../data/products';
+import { PRODUCTS, formatPrice } from '../data/products';
 import { ProductImage } from './ProductImage';
 import type { CurrencyCode, Product } from '../types/store';
 

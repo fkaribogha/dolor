@@ -1,6 +1,6 @@
 export function BuyTemplateButton() {
   const message = encodeURIComponent(
-    'Hello, I would like you to build a website for my brand using the Dolor website template (₦650,000).'
+    'Hello, I would like you to build a website for my brand using the Dolor website template (₦550,000).'
   );
   const href = `https://wa.me/2348153691027?text=${message}`;
 
@@ -9,7 +9,7 @@ export function BuyTemplateButton() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Buy this template for ₦650,000 on WhatsApp"
+      aria-label="Buy this template for ₦550,000 on WhatsApp"
       className="fixed right-0 top-1/2 -translate-y-1/2 z-[55] flex flex-col items-center justify-center rounded-l-full bg-black/45 backdrop-blur-xl text-white border border-r-0 border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_12px_36px_rgba(0,0,0,0.55)] pl-4 pr-3 py-2 sm:pl-5 sm:pr-4 sm:py-2.5 transition-all duration-150 hover:bg-black/60 hover:border-white/35 hover:-translate-x-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
     >
       <span className="flex items-center gap-1.5 sm:gap-2">
@@ -40,7 +40,7 @@ export function BuyTemplateButton() {
         </span>
       </span>
       <span className="font-body font-light text-[12px] sm:text-[15px] tracking-[0.12em] tabular-nums leading-tight mt-0.5 whitespace-nowrap">
-        ₦650,000
+        ₦550,000
       </span>
     </a>
   );

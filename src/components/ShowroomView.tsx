@@ -318,7 +318,7 @@ export function ShowroomView({
         />
 
         {/* Soft Centerpiece Chrome D Monogram */}
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-25">
+        {/* <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-25">
           <img
             src={MONOGRAM_LOGO_URL}
             alt=""
@@ -326,7 +326,7 @@ export function ShowroomView({
             referrerPolicy="no-referrer"
             className="w-48 md:w-72 h-auto object-contain product-cutout"
           />
-        </div>
+        </div> */}
 
         {/* Center Hero Piece: Obsidian Wool Suit */}
         <button
